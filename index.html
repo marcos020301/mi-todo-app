@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi To-Do App</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    
+<div class="container">
+    <h1>Mi lista de tareas</h1>
+
+   <div class="input-container">
+    <input type="text" id="taskInput" placeholder="Escribe una tarea...">
+
+    <select id="daySelect">
+      <option value="Lunes">Lunes</option>
+      <option value="Martes">Martes</option>
+      <option value="Miercoles">Miércoles</option>
+      <option value="Jueves">Jueves</option>
+      <option value="Viernes">Viernes</option>
+      <option value="Sabado">Sábado</option>
+      <option value="Domingo">Domingo</option>
+    </select>
+
+    <button id="addBtn">Añadir</button>
+   </div>
+
+   <div id="week">
+
+    <div class="day" id="Lunes">
+     <h3>Lunes</h3>
+     <ul></ul>
+    </div>
+
+    <div class="day" id="Martes">
+     <h3>Martes</h3>
+     <ul></ul>
+    </div>
+
+    <div class="day" id="Miercoles">
+     <h3>Miércoles</h3>
+     <ul></ul>
+    </div>
+
+    <div class="day" id="Jueves">
+     <h3>Jueves</h3>
+     <ul></ul>
+    </div>
+
+    <div class="day" id="Viernes">
+     <h3>Viernes</h3>
+     <ul></ul>
+    </div>
+
+    <div class="day" id="Sabado">
+     <h3>Sábado</h3>
+     <ul></ul>
+    </div>
+
+    <div class="day" id="Domingo">
+     <h3>Domingo</h3>
+     <ul></ul>
+    </div>
+
+    </div>
+      
+    <!--Filtros-->
+    <div class="filters">
+      <button>Todas</button>
+      <button>Completadas</button>
+      <button>Pendientes</button>
+    </div>
+
+    <!--El ul es donde se mostrarán las tareas-->
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
