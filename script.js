@@ -73,3 +73,19 @@ function addTaskToDOM(task) {
   li.appendChild(deleteBtn);
   ul.appendChild(li);
 }
+
+function filterTasks(type) {
+  // limpiar todo
+  document.querySelectorAll(".day ul").forEach(ul => ul.innerHTML = "");
+
+  // volver a pintar según filtro
+  tasks.forEach(task => {
+    if (type === "all") {
+      addTaskToDOM(task);
+    } else if (type === "completed" && task.completed) {
+      addTaskToDOM(task);
+    } else if (type === "pending" && !task.completed) {
+      addTaskToDOM(task);
+    }
+  });
+}
